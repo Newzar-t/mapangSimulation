@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    background-color:#76b7ce ;
+}
+
+main{
+    width:100%;
+    height:100vh;
+    overflow: hidden;
+    background-image: url("fondMapang.png");
+    background-position: center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:432px;
+    height:800px;
+    border-radius: 35px;
+    background-color: rgb(27, 27, 27);
+}
+
+iframe{
+    border-radius: 15px;
+}
+
